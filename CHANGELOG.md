@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-30
+
 ### Fixed
 
 - Memory growth: the date formatters are now created once and reused. A new one at every call kept native memory that
@@ -43,6 +45,7 @@ the notes of the version's GitHub Release.
 - VINs kept by Gladys as a secret field, sent only to NHTSA vPIC, never in
   the logs, the status nor `/data`.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-recalls-us/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-recalls-us/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-recalls-us/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-recalls-us/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-recalls-us/releases/tag/v0.1.1
